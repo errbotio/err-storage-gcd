@@ -1,1 +1,2 @@
-gcloud
+google-cloud-datastore>=2.27.2
+jsonpickle>=4.1.4
